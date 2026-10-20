@@ -28,6 +28,7 @@ library(vegan)
 library(anticlust)
 library(RColorBrewer)
 library(viridisLite)
+library(colorspace)
 library(pheatmap)
 library(knitr)
 library(kableExtra)
@@ -35,6 +36,8 @@ library(ggiraph)
 library(ggpattern)
 library(jsonlite)
 library(leaflet)
+library(rgl)
+options(rgl.useNULL = TRUE)
 
 knitr::opts_chunk$set(comment="", cache=T, warning = F, message = F, fig.path = "images-mthood/",
                       dev="svglite", dev.args=list(fix_text_size=FALSE),
@@ -72,7 +75,7 @@ specs <- dat.points %>% as_tibble %>% count(species, phylum, name="n_total") %>%
   mutate(phylum = fct_recode(phylum, !!!phyla), emoji = recode(phylum, !!!phylum_emojis))
 ```
 
-```{r load_gbif}
+```{r load_gbif, dev='png', dev.args=list()}
 ggplot() + 
   geom_sf(data=dat.points, aes(color=fct_recode(phylum, !!!phyla)), size=0.3) + 
   coord_sf(expand = F)+
@@ -306,28 +309,34 @@ photoplot <- ggplot() +
 
 # Species that vary across space
 
-To visualize the similarity between communities, run an NMDS ordination on relative abundances. Each point represents a pebble, with pebbles of similar communities clustering together. Colors show the assigned k-means cluster. Common species (over 300 observations) are labeled near the pebbles where they are most observed, and colored by phylum.
+To visualize the similarity between communities, run an NMDS ordination on relative abundances. Each point represents a pebble, with pebbles of similar communities clustering together. Colors show the assigned k-means cluster. Common species (over 300 observations) are labeled near the pebbles where they are most observed.
 
 ```{r nmds, fig.height=8, fig.width=8}
-plot_nmds <- function(data, grid, min_to_show) {
-  nmds <- metaMDS(data, trace=F)
-  
-  par(bg="black", mar=c(0,0,0,0))
-  plot(nmds, type="n", axes=F, ann=F)
-  points(nmds, display="sites", col=pal[grid$cluster], pch=19, cex=1.5)
-  text(nmds, display="species", cex=0.7, font=4,
-       col=if_else(specs$n_total > min_to_show, phylum_pal[specs$phylum], alpha("black",0)))
-  legend("topleft", levels(specs$phylum), fill=phylum_pal, bty="n", text.col="white")
-  par(bg="white")
-}
-plot_nmds(dat.tri, tri.full, 300)
+min_to_show <- 300
+nmds <- metaMDS(decostand(dat.tri, "hellinger"), trace=F, autotransform = F)
+
+par(mar=c(0,0,0,0))
+plot(nmds, type="n", axes=F, ann=F)
+points(nmds, display="sites", col=pal[tri.full$cluster], pch=19, cex=1.5)
+text(nmds, display="species", cex=0.7, font=4,
+     col=if_else(specs$n_total > min_to_show, alpha("black",0.4), alpha("black",0)))#phylum_pal[specs$phylum]
+#legend("topleft", levels(specs$phylum), fill=phylum_pal, bty="n", text.col="black")
+```
+
+```{r nmds_3d, fig.height=8, fig.width=8}
+nmds3d <- metaMDS(decostand(dat.tri, "hellinger"), trace=F, autotransform = F, k=3)
+pts <- scores(nmds3d, display="sites") %>% as.data.frame()
+
+plot3d(pts[,1], pts[,2], pts[,3], type="n", decorate=F, xlab ="", ylab="", zlab="")
+pch3d(pts[,1], pts[,2], pts[,3], col = pal[tri.full$cluster], pch=19, cex=0.2)
+rglwidget()
 ```
 
 # Heatmap of relative abundance
 
 A raw view of the data that shows the relative abundance of each species (rows) in each pebble (columns). Both species and pebbles are clustered into dendrograms, producing prominent pastures of pebbles for each cluster. To read the labels, open the image in a new tab and zoom in.
 
-```{r heatmap, fig.width=12, fig.height=12}
+```{r heatmap, fig.width=12, fig.height=12, dev='png', dev.args=list()}
 pheatmap(t(decostand(dat.tri, method="hellinger")), clustering_method="mcquitty", color = mako(100),
          annotation_col = data.frame(cluster=tri.full$cluster, row.names=1:nrow(tri.full)),
          annotation_row = data.frame(phylum=specs$phylum, row.names = specs$species),
@@ -339,9 +348,27 @@ pheatmap(t(decostand(dat.tri, method="hellinger")), clustering_method="mcquitty"
 Order the clusters by similarity in a linear gradient. This could capture an urban to forest gradient, or riparian to alpine, or differences in human interest for different areas. To do this, order clusters  along the number line by running a 1 dimensional NMDS ordination on the centers of each cluster. Then map the ordered cluster number to a color scale.
 
 ```{r gradient}
-tri.km.nmds <- metaMDS(tri.km$centers, k=1, trace=F)
+tri.km.nmds <- metaMDS(decostand(tri.km$centers, "hellinger"), k=1, trace=F, autotransform=F)
 tri.full$cluster_ordered <- factor(as.integer(factor(tri.full$cluster, levels=order(t(tri.km.nmds$points)))))
 ggplot() + geom_sf(data = tri.full, aes(fill = cluster_ordered), linewidth=0.5, color="grey80") + 
   theme_void() + scale_fill_viridis_d("Cluster", option="mako", guide="none")
+```
+
+# Color areas individually
+
+Paint the pebbles individually by their similarity to each other. Map the angle and radius of points in a 2D NMDS ordination onto hue and chroma, keeping luminance fixed.
+
+```{r gradient_2d}
+nmds.color <- scores(nmds, display ="sites") %>% as_tibble() %>% 
+  mutate(radius = sqrt(NMDS1^2 + NMDS2^2),
+         degrees = atan2(NMDS1, NMDS2) * 180 / pi,
+         hue = (90 + degrees) %% 360,
+         luminance = 65,
+         chroma = max_chroma(hue, luminance) * scales::rescale(radius, to = c(0.75, 1)),
+         col = hcl(h = hue, c = chroma, l = luminance))
+#hclplot(nmds.color$col, lwd=0)
+
+ggplot() + geom_sf(data = tri.full, aes(fill = nmds.color$col), linewidth=0.5, color="grey80") + 
+  theme_void() + scale_fill_identity(guide="none") 
 ```
 
