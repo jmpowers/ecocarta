@@ -1,0 +1,64 @@
+species,phylum,n_total,emoji,cells,photo
+Agelenidae,spider,91,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/6073312/square.jpeg
+Anasaitis canosus,spider,63,🕷,3,https://inaturalist-open-data.s3.amazonaws.com/photos/2680904/square.JPG
+Anolis carolinensis,reptile,33,🦎,1,https://inaturalist-open-data.s3.amazonaws.com/photos/2626904/square.jpg
+Anthrenus verbasci,insect,383,🦗,9,https://inaturalist-open-data.s3.amazonaws.com/photos/207178146/square.jpg
+Anyphaena,spider,69,🕷,3,https://inaturalist-open-data.s3.amazonaws.com/photos/46621880/square.jpg
+Araneae,spider,123,🕷,3,https://inaturalist-open-data.s3.amazonaws.com/photos/269162938/square.jpeg
+Araneoidea,spider,68,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/66491238/square.jpg
+Attagenus fasciatus,insect,15,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/477237688/square.jpg
+Attulus fasciger,spider,147,🕷,4,https://inaturalist-open-data.s3.amazonaws.com/photos/41155089/square.jpeg
+Camponotus pennsylvanicus,insect,119,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/548926/square.jpg
+Centruroides vittatus,spider,42,🕷,3,https://inaturalist-open-data.s3.amazonaws.com/photos/130842518/square.jpg
+Cheiracanthium,spider,331,🕷,6,https://inaturalist-open-data.s3.amazonaws.com/photos/295601889/square.jpeg
+Clogmia albipunctata,insect,329,🦗,5,https://inaturalist-open-data.s3.amazonaws.com/photos/385527160/square.jpg
+Ctenolepisma longicaudatum,insect,158,🦗,2,https://inaturalist-open-data.s3.amazonaws.com/photos/181003709/square.jpg
+Dermestes lardarius,insect,112,🦗,2,https://inaturalist-open-data.s3.amazonaws.com/photos/484397872/square.jpg
+Diptera,insect,73,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/145526721/square.jpg
+Entelegynae,spider,194,🕷,2,https://static.inaturalist.org/photos/119658293/square.jpeg
+Eratigena duellica,spider,70,🕷,4,https://inaturalist-open-data.s3.amazonaws.com/photos/127921719/square.jpeg
+Evania appendigaster,insect,66,🦗,1,https://static.inaturalist.org/photos/537032383/square.jpg
+Fungi,other,52,🍄,2,https://inaturalist-open-data.s3.amazonaws.com/photos/260296784/square.jpg
+Gibbium aequinoctiale,insect,33,🦗,1,https://static.inaturalist.org/photos/57984235/square.jpg
+Gnaphosidae,spider,130,🕷,2,https://static.inaturalist.org/photos/595364943/square.jpg
+Halyomorpha halys,insect,554,🦗,23,https://inaturalist-open-data.s3.amazonaws.com/photos/251561287/square.jpeg
+Harmonia axyridis,insect,571,🦗,17,https://inaturalist-open-data.s3.amazonaws.com/photos/30978499/square.jpg
+Hemidactylus mabouia,reptile,78,🦎,4,https://inaturalist-open-data.s3.amazonaws.com/photos/769573049/square.jpg
+Hemidactylus turcicus,reptile,107,🦎,1,https://inaturalist-open-data.s3.amazonaws.com/photos/171801218/square.jpg
+Herpyllus ecclesiasticus,spider,247,🕷,5,https://inaturalist-open-data.s3.amazonaws.com/photos/248724154/square.jpg
+Ichneumonidae,insect,40,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/287485650/square.jpg
+Jadera haematoloma,insect,92,🦗,2,https://inaturalist-open-data.s3.amazonaws.com/photos/109817/square.jpg
+Kukulcania hibernalis,spider,37,🕷,2,https://inaturalist-open-data.s3.amazonaws.com/photos/1862502/square.JPG
+Lepidoptera,insect,160,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/36127/square.jpg
+Loxosceles,spider,10,🕷,1,https://static.inaturalist.org/photos/40321490/square.jpeg
+Loxosceles reclusa,spider,131,🕷,3,https://static.inaturalist.org/photos/40321490/square.jpeg
+Lycosidae,spider,99,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/491213904/square.png
+Metacyrba taeniola,spider,57,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/38987236/square.jpeg
+Oecobius,spider,120,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/46410687/square.jpg
+Oecobius navus,spider,39,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/170236334/square.jpg
+Oinophila v-flava,insect,38,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/20468939/square.jpeg
+Passer domesticus,bird,52,🐦,1,https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/square.jpg
+Periplaneta,insect,37,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/28767889/square.jpg
+Periplaneta americana,insect,148,🦗,2,https://static.inaturalist.org/photos/333722306/square.jpg
+Periplaneta fuliginosa,insect,92,🦗,2,https://inaturalist-open-data.s3.amazonaws.com/photos/913648/square.jpg
+Pheidole megacephala,insect,10,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/179975701/square.jpg
+Phidippus audax,spider,205,🕷,3,https://inaturalist-open-data.s3.amazonaws.com/photos/9945757/square.jpeg
+Pholcidae,spider,178,🕷,2,https://static.inaturalist.org/photos/181737145/square.jpeg
+Pholcus,spider,332,🕷,6,https://inaturalist-open-data.s3.amazonaws.com/photos/221464709/square.jpg
+Pholcus phalangioides,spider,404,🕷,13,https://static.inaturalist.org/photos/255313773/square.jpg
+Platycryptus californicus,spider,36,🕷,2,https://static.inaturalist.org/photos/62461838/square.jpg
+Platycryptus undatus,spider,193,🕷,5,https://static.inaturalist.org/photos/509762075/square.jpg
+Plexippus paykulli,spider,47,🕷,2,https://static.inaturalist.org/photos/12024894/square.jpg
+Plodia interpunctella,insect,216,🦗,3,https://inaturalist-open-data.s3.amazonaws.com/photos/655494534/square.jpg
+Salticus scenicus,spider,85,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/306430245/square.jpg
+Scotophaeus blackwalli,spider,93,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/71016746/square.jpeg
+Scutigera coleoptrata,other animal,417,🐌,8,https://inaturalist-open-data.s3.amazonaws.com/photos/98501891/square.jpg
+Scytodes,spider,80,🕷,4,https://inaturalist-open-data.s3.amazonaws.com/photos/196192472/square.jpeg
+Steatoda,spider,181,🕷,1,https://static.inaturalist.org/photos/338388243/square.jpg
+Steatoda grossa,spider,118,🕷,1,https://inaturalist-open-data.s3.amazonaws.com/photos/1416412/square.jpg
+Steatoda triangulosa,spider,408,🕷,6,https://inaturalist-open-data.s3.amazonaws.com/photos/287355314/square.jpeg
+Tachycines asynamorus,insect,135,🦗,3,https://inaturalist-open-data.s3.amazonaws.com/photos/9240042/square.jpg
+Tegenaria domestica,spider,120,🕷,3,https://static.inaturalist.org/photos/231461800/square.jpg
+Theridiidae,spider,202,🕷,2,https://static.inaturalist.org/photos/94145360/square.jpeg
+Velarifictorus micado,insect,43,🦗,1,https://inaturalist-open-data.s3.amazonaws.com/photos/4649712/square.jpg
+Vespula germanica,insect,68,🦗,2,https://inaturalist-open-data.s3.amazonaws.com/photos/99045394/square.jpg

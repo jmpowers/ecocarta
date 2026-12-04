@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='svglite' width='576.00pt' height='576.00pt' viewBox='0 0 576.00 576.00'>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='576.00pt' height='576.00pt' viewBox='0 0 576.00 576.00'>
+<g class='svglite'>
 <defs>
   <style type='text/css'><![CDATA[
     .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
@@ -12,6 +13,10 @@
     .svglite text {
       white-space: pre;
     }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
   ]]></style>
 </defs>
 <rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
@@ -21,351 +26,620 @@
   </clipPath>
 </defs>
 <g clip-path='url(#cpMC4wMHw1NzYuMDB8MC4wMHw1NzYuMDA=)'>
-<circle cx='178.97' cy='230.57' r='2.70' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
-<circle cx='217.80' cy='284.72' r='2.70' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
-<circle cx='204.34' cy='236.51' r='2.70' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
-<circle cx='216.93' cy='256.22' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='178.72' cy='306.55' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='215.65' cy='267.62' r='2.70' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
-<circle cx='217.06' cy='264.72' r='2.70' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
-<circle cx='215.68' cy='316.71' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='201.04' cy='329.52' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='215.74' cy='312.77' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='188.60' cy='325.52' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='196.52' cy='252.80' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='170.33' cy='314.12' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='216.16' cy='352.68' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='148.37' cy='338.45' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='215.06' cy='335.33' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='180.53' cy='381.61' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='216.18' cy='346.81' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='204.99' cy='361.63' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='269.40' cy='264.63' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='250.00' cy='250.13' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='37.88' cy='288.71' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='202.50' cy='342.38' r='2.70' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
-<circle cx='153.92' cy='156.57' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='257.98' cy='351.29' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='21.33' cy='227.94' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='100.23' cy='185.90' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='229.74' cy='261.27' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='429.01' cy='358.51' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='340.46' cy='415.23' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='301.20' cy='297.01' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='249.56' cy='379.33' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='290.66' cy='386.20' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='321.74' cy='421.98' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='262.22' cy='355.27' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='318.77' cy='402.17' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='258.10' cy='333.03' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='296.38' cy='309.78' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='267.38' cy='301.37' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='285.65' cy='266.73' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='297.81' cy='288.98' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='284.46' cy='381.80' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='274.24' cy='258.90' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='282.24' cy='316.28' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='434.48' cy='209.09' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='402.72' cy='264.44' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='347.00' cy='298.78' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='261.50' cy='146.71' r='2.70' style='stroke-width: 0.75; stroke: #80B1D3; fill: #80B1D3;' />
-<circle cx='378.48' cy='208.60' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='351.00' cy='289.74' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='297.92' cy='250.75' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='246.20' cy='370.73' r='2.70' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
-<circle cx='287.09' cy='241.17' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='264.69' cy='254.47' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='297.43' cy='324.79' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='124.06' cy='92.47' r='2.70' style='stroke-width: 0.75; stroke: #FB8072; fill: #FB8072;' />
-<circle cx='399.01' cy='154.74' r='2.70' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
-<circle cx='277.42' cy='309.65' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='266.51' cy='248.49' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='335.85' cy='314.98' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='289.04' cy='340.40' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='304.72' cy='336.35' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='262.32' cy='316.38' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='272.90' cy='369.77' r='2.70' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
-<circle cx='377.47' cy='65.88' r='2.70' style='stroke-width: 0.75; stroke: #8DD3C7; fill: #8DD3C7;' />
-<circle cx='302.10' cy='294.32' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='306.16' cy='284.65' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='304.46' cy='225.22' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='294.86' cy='290.55' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='378.49' cy='342.18' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='370.73' cy='263.73' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='273.88' cy='294.46' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='333.46' cy='274.75' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='308.24' cy='234.34' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='414.77' cy='303.35' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='290.69' cy='220.16' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='268.73' cy='283.08' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='297.74' cy='136.95' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='271.72' cy='293.03' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='318.11' cy='176.60' r='2.70' style='stroke-width: 0.75; stroke: #8DD3C7; fill: #8DD3C7;' />
-<circle cx='203.36' cy='132.33' r='2.70' style='stroke-width: 0.75; stroke: #8DD3C7; fill: #8DD3C7;' />
-<circle cx='248.30' cy='301.32' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='273.01' cy='247.71' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='298.23' cy='274.37' r='2.70' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
-<circle cx='241.13' cy='192.75' r='2.70' style='stroke-width: 0.75; stroke: #FB8072; fill: #FB8072;' />
-<circle cx='255.48' cy='215.43' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='390.01' cy='97.44' r='2.70' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
-<circle cx='318.93' cy='238.13' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='319.82' cy='244.87' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='271.83' cy='214.06' r='2.70' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
-<circle cx='276.22' cy='266.63' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='300.95' cy='260.60' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='307.63' cy='265.78' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='554.67' cy='240.22' r='2.70' style='stroke-width: 0.75; stroke: #FFFFB3; fill: #FFFFB3;' />
-<circle cx='295.34' cy='242.23' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='309.07' cy='247.08' r='2.70' style='stroke-width: 0.75; stroke: #BEBADA; fill: #BEBADA;' />
-<circle cx='176.26' cy='61.33' r='2.70' style='stroke-width: 0.75; stroke: #FB8072; fill: #FB8072;' />
-<text x='411.08' y='262.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Crested Millipedes</text>
-<text x='220.03' y='280.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Acalyptrate Flies</text>
-<text x='175.71' y='331.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Aedes</text>
-<text x='184.44' y='443.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow Fever Mosquito</text>
-<text x='325.21' y='370.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Asian Tiger Mosquito</text>
-<text x='186.81' y='237.00' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Funnel Weavers</text>
-<text x='148.73' y='249.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Funnel Weavers</text>
-<text x='265.16' y='185.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Grass Spiders</text>
-<text x='309.26' y='478.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Twin-flagged Jumping Spider</text>
-<text x='324.44' y='506.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Green Anole</text>
-<text x='380.02' y='197.36' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Eurasian Red-and-black Melyrid</text>
-<text x='294.90' y='332.27' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Carpet Beetles</text>
-<text x='325.79' y='350.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Asian Carpet Beetle</text>
-<text x='317.83' y='331.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Varied Carpet Beetle</text>
-<text x='250.34' y='308.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Anyphaena</text>
-<text x='284.82' y='295.62' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ghost Spiders</text>
-<text x='317.46' y='212.29' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Aphids</text>
-<text x='246.47' y='276.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Western Honey Bee</text>
-<text x='232.75' y='321.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Spiders</text>
-<text x='217.89' y='303.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Orbweavers</text>
-<text x='238.79' y='252.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Orbweavers and Allies</text>
-<text x='229.58' y='297.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Typical Spiders</text>
-<text x='156.21' y='173.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cross Orbweaver</text>
-<text x='318.91' y='316.79' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Nosy Pill Woodlouse</text>
-<text x='287.03' y='194.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Common Pill Woodlouse</text>
-<text x='160.17' y='472.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Witch</text>
-<text x='305.52' y='158.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Carpet Beetles</text>
-<text x='285.99' y='181.22' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Attagenus unicolor species group</text>
-<text x='322.76' y='258.49' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Asiatic Wall Jumping Spider</text>
-<text x='342.10' y='401.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Red-legged Spider Wasp</text>
-<text x='300.89' y='329.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Oriental Cockroach</text>
-<text x='307.13' y='410.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Blattella</text>
-<text x='235.27' y='324.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>German Cockroach</text>
-<text x='289.27' y='361.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cockroaches and Termites</text>
-<text x='387.09' y='234.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Eastern Boxelder Bug</text>
-<text x='142.64' y='355.29' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brachyceran Flies</text>
-<text x='289.11' y='299.82' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Braconid Wasps</text>
-<text x='275.07' y='279.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Blow Flies</text>
-<text x='222.91' y='276.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Calyptrate Flies</text>
-<text x='239.59' y='221.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Carpenter Ants</text>
-<text x='283.60' y='189.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Eastern Black Carpenter Ant</text>
-<text x='296.44' y='314.25' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Ant-mimic Sac Spiders</text>
-<text x='352.68' y='231.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-palped Ant-mimic Sac Spider</text>
-<text x='218.08' y='242.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Gall and Forest Midges</text>
-<text x='247.24' y='447.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Striped Bark Scorpion</text>
-<text x='293.23' y='216.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Camel Crickets</text>
-<text x='271.66' y='301.24' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Blue Mud-dauber Wasp</text>
-<text x='258.59' y='207.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Longlegged Sac Spiders</text>
-<text x='353.33' y='232.88' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Northern Yellow Sac Spider</text>
-<text x='238.85' y='106.77' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Pseudoscorpion</text>
-<text x='216.19' y='293.29' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Non-biting Midges</text>
-<text x='289.21' y='304.17' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chironomini</text>
-<text x='256.98' y='355.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chironomus Group</text>
-<text x='375.28' y='395.73' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Metallic Bluish-green Cuckoo Wasp</text>
-<text x='250.52' y='359.62' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>common green lacewings</text>
-<text x='167.19' y='332.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chrysopini</text>
-<text x='175.27' y='181.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Leafhoppers</text>
-<text x='309.20' y='252.92' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Bed Bug</text>
-<text x='278.04' y='313.42' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Bathroom Moth Fly</text>
-<text x='205.52' y='231.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Beetles</text>
-<text x='366.26' y='205.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Coras</text>
-<text x='170.36' y='295.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Coriarachnini</text>
-<text x='367.89' y='332.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Ctenolepisma</text>
-<text x='309.94' y='256.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Four-lined Silverfish</text>
-<text x='257.40' y='405.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Long-tailed Silverfish</text>
-<text x='240.03' y='334.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Culex</text>
-<text x='189.36' y='238.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Culicine Mosquitoes</text>
-<text x='360.84' y='231.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>American Dog Tick</text>
-<text x='221.03' y='148.77' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Larder Beetle</text>
-<text x='310.03' y='299.36' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Skin Beetles</text>
-<text x='262.44' y='376.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Spotted Cucumber Beetle</text>
-<text x='257.51' y='316.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Flies</text>
-<text x='334.82' y='299.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Dark Fishing Spider</text>
-<text x='282.87' y='287.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Small Fruit Flies</text>
-<text x='303.73' y='333.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Drosophila repleta</text>
-<text x='258.55' y='300.04' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Vinegar and Fruit Flies</text>
-<text x='198.47' y='306.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Woodlouse Spider</text>
-<text x='304.62' y='347.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Click Beetles</text>
-<text x='244.27' y='223.68' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Entelegyne Spiders</text>
-<text x='199.62' y='202.54' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Slender Springtails</text>
-<text x='139.96' y='239.04' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Giant House Spider</text>
-<text x='258.71' y='446.03' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Ring-legged Earwig</text>
-<text x='85.68' y='308.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pug Moths</text>
-<text x='299.83' y='456.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Blue-eyed Ensign Wasp</text>
-<text x='362.37' y='242.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Oriental Beetle</text>
-<text x='295.77' y='165.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>European Earwig</text>
-<text x='251.76' y='351.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Ants</text>
-<text x='256.72' y='298.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Fungi Including Lichens</text>
-<text x='347.90' y='375.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>fuscatus-group Paper Wasps</text>
-<text x='416.92' y='284.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Galerita bicolor</text>
-<text x='164.73' y='243.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Curved-horn Moths</text>
-<text x='530.80' y='283.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Smooth Spider Beetle</text>
-<text x='156.10' y='267.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Stealthy Ground Spiders</text>
-<text x='151.03' y='454.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Tropical House Cricket</text>
-<text x='190.30' y='349.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Gryllus</text>
-<text x='352.41' y='232.93' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Brown Marmorated Stink Bug</text>
-<text x='316.37' y='209.44' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Asian Lady Beetle</text>
-<text x='169.89' y='351.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Adanson's House Jumper</text>
-<text x='219.63' y='488.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Tropical House Gecko</text>
-<text x='287.72' y='498.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Mediterranean Gecko</text>
-<text x='359.07' y='386.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Bark Centipede</text>
-<text x='298.63' y='396.93' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Black Soldier Fly</text>
-<text x='344.35' y='254.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Eastern Parson Spider</text>
-<text x='105.32' y='400.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Western Parson Spider</text>
-<text x='341.11' y='307.79' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>garden ghost spider</text>
-<text x='105.85' y='408.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Marbled Cellar Spider</text>
-<text x='386.25' y='336.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Green Cloverworm Moth</text>
-<text x='78.06' y='214.42' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ichneumonid Wasps</text>
-<text x='63.67' y='186.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ichneumonid and Braconid Wasps</text>
-<text x='85.42' y='300.81' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Insects</text>
-<text x='103.91' y='507.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Red-shouldered Bug</text>
-<text x='313.46' y='430.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Southern House Spider</text>
-<text x='214.55' y='409.46' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tobacco Beetle</text>
-<text x='188.46' y='472.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Widow</text>
-<text x='84.24' y='327.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Western Black Widow</text>
-<text x='221.98' y='287.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Butterflies and Moths</text>
-<text x='226.64' y='179.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Common Silverfish</text>
-<text x='261.88' y='354.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Typical Silverfishes</text>
-<text x='252.45' y='170.79' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Western Conifer Seed Bug</text>
-<text x='278.05' y='288.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>flowerpot parasol</text>
-<text x='157.93' y='421.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Argentine Ant</text>
-<text x='266.01' y='309.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Domestic Booklice</text>
-<text x='225.29' y='221.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Stone Centipedes</text>
-<text x='366.24' y='397.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Brown Recluse</text>
-<text x='285.23' y='233.90' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Greenbottle Flies</text>
-<text x='362.94' y='140.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common European Greenbottle Fly</text>
-<text x='279.39' y='294.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Wolf Spiders</text>
-<text x='342.15' y='350.27' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Lycosinae</text>
-<text x='369.85' y='245.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Dimorphic Jumping Spider</text>
-<text x='231.80' y='362.20' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Scaled Hump-backed Fly</text>
-<text x='345.90' y='266.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Melanotus</text>
-<text x='207.91' y='321.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>June Beetles</text>
-<text x='230.16' y='488.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Gray Wall Jumping Spider</text>
-<text x='280.97' y='387.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Ribbon Jumping Spider</text>
-<text x='209.43' y='455.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>South American Toothed Hacklemesh Weaver</text>
-<text x='139.00' y='442.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mexigonus</text>
-<text x='316.04' y='320.27' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Mouse</text>
-<text x='339.78' y='164.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Musca</text>
-<text x='255.41' y='342.17' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Common House Fly</text>
-<text x='244.20' y='153.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Flies and Allies</text>
-<text x='159.74' y='210.86' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Muscoid Flies</text>
-<text x='178.85' y='260.90' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Fungus Gnats</text>
-<text x='488.91' y='219.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-necked Seed Bug</text>
-<text x='424.44' y='196.59' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>flea jumping spider</text>
-<text x='249.84' y='211.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Nematoceran Flies</text>
-<text x='269.74' y='285.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tiger Crane Flies</text>
-<text x='229.31' y='267.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Large Yellow Underwing</text>
-<text x='55.32' y='284.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cutworm Moths and Allies</text>
-<text x='162.68' y='279.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cutworms and Dart Moths</text>
-<text x='293.40' y='291.67' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Owlet Moths and Allies</text>
-<text x='231.91' y='384.24' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Wall Spiders</text>
-<text x='195.55' y='401.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wall Spider</text>
-<text x='196.61' y='234.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bot Flies, Blow Flies, and Allies</text>
-<text x='114.69' y='390.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow V Moth</text>
-<text x='165.55' y='174.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ophion</text>
-<text x='175.01' y='153.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Strawberry Root Weevil</text>
-<text x='254.49' y='200.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Vine Weevil</text>
-<text x='289.32' y='338.68' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Greenhouse Millipede</text>
-<text x='374.67' y='151.70' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Colourful Comb-footed Spiders</text>
-<text x='353.04' y='287.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Common House Spider</text>
-<text x='394.59' y='334.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>North American Wood Cockroaches</text>
-<text x='199.47' y='220.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Thin-legged Wolf Spiders</text>
-<text x='334.68' y='370.53' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>House Sparrow</text>
-<text x='259.60' y='312.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Penicillium</text>
-<text x='251.60' y='399.41' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Periplaneta</text>
-<text x='282.14' y='408.38' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>American Cockroach</text>
-<text x='285.82' y='423.49' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Smoky Brown Cockroach</text>
-<text x='114.81' y='428.98' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Turkestan Cockroach</text>
-<text x='295.95' y='244.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>North American Deer Mice</text>
-<text x='354.83' y='332.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>White-footed Mouse</text>
-<text x='263.58' y='508.00' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Household Casebearer</text>
-<text x='260.45' y='275.86' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Phidippus</text>
-<text x='279.74' y='238.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Bold Jumping Spider</text>
-<text x='94.57' y='393.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Johnson's Jumping Spider</text>
-<text x='176.76' y='254.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Running Crab Spiders</text>
-<text x='312.08' y='203.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Running Crab Spiders</text>
-<text x='197.51' y='334.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Cellar Spiders</text>
-<text x='364.34' y='250.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Common Cellar Spiders</text>
-<text x='393.03' y='175.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Cellar Spider</text>
-<text x='308.01' y='291.92' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Long-bodied Cellar Spider</text>
-<text x='268.57' y='327.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Humpbacked Flies</text>
-<text x='367.81' y='318.25' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>May Beetles</text>
-<text x='395.65' y='240.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>American Nursery Web Spider</text>
-<text x='48.86' y='284.87' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>California Flattened Jumping Spider</text>
-<text x='386.70' y='269.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Tan Jumping Spider</text>
-<text x='288.08' y='516.95' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pantropical Jumping Spider</text>
-<text x='322.45' y='264.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Indian-Meal Moth</text>
-<text x='256.03' y='329.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Diamondback Moth</text>
-<text x='254.02' y='270.03' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>European Paper Wasp</text>
-<text x='342.68' y='195.80' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Northern Paper Wasp</text>
-<text x='383.88' y='311.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Metric Paper Wasp</text>
-<text x='229.47' y='187.59' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cluster Flies</text>
-<text x='128.19' y='222.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Powder Blue Isopod</text>
-<text x='345.67' y='230.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black-palped Jumping Spider</text>
-<text x='315.48' y='216.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mealybugs</text>
-<text x='310.93' y='205.79' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pseudoophonus</text>
-<text x='211.44' y='360.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Psychoda</text>
-<text x='274.56' y='288.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Moth Flies</text>
-<text x='426.66' y='287.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Winged and Once-winged Insects</text>
-<text x='418.08' y='248.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Meal moth</text>
-<text x='342.85' y='473.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Rabid Wolf Spider</text>
-<text x='236.83' y='171.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Masked Hunter</text>
-<text x='167.36' y='223.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>RTA Clade Spiders</text>
-<text x='275.45' y='299.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Jumping Spiders</text>
-<text x='199.61' y='127.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Zebra Jumping Spider</text>
-<text x='310.17' y='362.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Flesh Flies and Satellite Flies</text>
-<text x='290.38' y='398.41' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow-legged Mud-dauber Wasp</text>
-<text x='158.51' y='276.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brush-legged Spiders</text>
-<text x='259.06' y='287.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Dark-winged Fungus Gnats</text>
-<text x='280.26' y='299.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Fungus Gnats and Gall Midges</text>
-<text x='131.74' y='334.55' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Mouse Spider</text>
-<text x='395.81' y='256.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>House Centipede</text>
-<text x='247.69' y='418.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Scytodes</text>
-<text x='326.77' y='253.29' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Spitting Spider</text>
-<text x='92.97' y='278.25' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Sergiolus</text>
-<text x='313.86' y='374.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>shortbodied cellar spider</text>
-<text x='205.01' y='279.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>False Widow Spiders</text>
-<text x='341.17' y='216.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Boreal Combfoot</text>
-<text x='162.39' y='366.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>False Black Widow</text>
-<text x='101.27' y='400.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Noble False Widow</text>
-<text x='299.97' y='271.09' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Triangulate Combfoot</text>
-<text x='318.15' y='214.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Drugstore Beetle</text>
-<text x='291.06' y='321.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown-banded Cockroach</text>
-<text x='407.35' y='280.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Greenhouse Camel Cricket</text>
-<text x='266.48' y='463.54' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ghost Ant</text>
-<text x='302.72' y='268.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Odorous House Ant</text>
-<text x='206.20' y='136.62' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Barn Funnel Weaver</text>
-<text x='255.41' y='375.09' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Darkling Beetles</text>
-<text x='249.21' y='224.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Immigrant Pavement Ant</text>
-<text x='254.14' y='274.48' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Comb-footed Spiders</text>
-<text x='332.78' y='282.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tigrosa</text>
-<text x='352.58' y='461.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tigrosa annexa</text>
-<text x='386.66' y='300.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wetland Giant Wolf Spider</text>
-<text x='235.90' y='340.86' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Case-bearing Clothes Moth</text>
-<text x='236.90' y='354.29' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Fungus Moths, Clothes Moths, &amp; Allies</text>
-<text x='196.95' y='272.85' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tineinae</text>
-<text x='239.28' y='194.64' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Webbing Clothes Moth</text>
-<text x='196.32' y='375.27' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Common Crane Flies</text>
-<text x='251.90' y='292.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Crane Flies</text>
-<text x='327.51' y='234.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Broad-faced Sac Spider</text>
-<text x='276.17' y='230.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trichocera</text>
-<text x='118.37' y='363.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Triplicitipula</text>
-<text x='259.92' y='262.62' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trochosa</text>
-<text x='320.86' y='308.05' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trogoderma</text>
-<text x='385.03' y='188.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Japanese Burrowing Cricket</text>
-<text x='278.78' y='137.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>German Yellowjacket</text>
-<text x='342.43' y='251.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Yellowjacket</text>
-<text x='233.32' y='217.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #666666; font-family: "Arial";'>Ground Crab Spiders</text>
-<text x='134.47' y='373.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mediterranean Spiny False Wolf Spider</text>
+<circle cx='333.49' cy='295.23' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='313.16' cy='354.43' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='335.37' cy='307.92' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='460.86' cy='225.94' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='438.23' cy='193.56' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='228.95' cy='199.01' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='239.26' cy='160.16' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='506.16' cy='210.26' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='299.12' cy='267.12' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='405.87' cy='200.86' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='452.00' cy='282.96' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='426.17' cy='221.87' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='272.99' cy='303.76' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='316.64' cy='166.49' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='438.81' cy='176.89' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='478.96' cy='262.17' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='280.67' cy='255.11' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='231.23' cy='255.72' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='442.85' cy='236.55' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='318.21' cy='338.45' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='323.37' cy='303.34' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='212.35' cy='246.41' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='187.28' cy='182.30' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='399.52' cy='258.72' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='479.84' cy='218.84' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='469.50' cy='168.60' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='425.87' cy='257.38' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='325.49' cy='164.46' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='278.78' cy='97.77' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='396.78' cy='306.97' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='320.98' cy='128.87' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='227.26' cy='317.79' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='358.51' cy='189.36' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='163.24' cy='279.82' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='338.55' cy='349.10' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='460.80' cy='178.10' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='280.25' cy='281.15' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='473.07' cy='74.13' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='313.86' cy='206.05' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='444.13' cy='234.21' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='312.94' cy='153.18' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='314.57' cy='136.61' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='470.58' cy='327.32' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='247.20' cy='302.43' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='432.64' cy='303.93' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='461.06' cy='229.54' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='409.05' cy='216.06' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='352.44' cy='364.63' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='318.81' cy='266.75' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='292.92' cy='319.43' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='303.71' cy='303.95' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='428.69' cy='188.89' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='468.94' cy='234.65' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='305.37' cy='275.27' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='397.40' cy='197.34' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='407.54' cy='371.14' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='290.99' cy='133.73' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='498.18' cy='270.51' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='437.12' cy='207.41' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='455.89' cy='206.95' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='444.33' cy='247.15' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='404.75' cy='318.39' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='219.89' cy='266.39' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='482.55' cy='332.58' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='398.14' cy='169.05' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='176.81' cy='214.47' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='465.27' cy='244.32' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='416.31' cy='327.65' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='323.34' cy='319.75' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='427.28' cy='209.39' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='388.48' cy='134.29' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='433.93' cy='267.77' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='431.89' cy='225.82' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='420.94' cy='203.51' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='375.11' cy='301.29' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='402.93' cy='213.74' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='467.64' cy='226.32' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='368.44' cy='227.04' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='315.06' cy='289.63' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='468.89' cy='220.43' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='484.14' cy='233.15' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='443.56' cy='213.04' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='356.48' cy='217.07' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='448.27' cy='167.43' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='365.53' cy='213.16' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='430.76' cy='229.73' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='501.88' cy='259.56' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='376.03' cy='302.71' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='340.20' cy='198.13' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='418.59' cy='333.83' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='387.86' cy='251.46' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='414.65' cy='144.66' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='169.53' cy='200.75' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='368.47' cy='57.90' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='394.03' cy='315.74' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='387.17' cy='182.14' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='452.46' cy='245.17' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='331.07' cy='124.74' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='442.90' cy='242.73' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='436.42' cy='187.81' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='470.63' cy='203.96' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='415.86' cy='206.01' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='293.34' cy='152.69' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='481.49' cy='211.18' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='364.56' cy='208.17' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='324.49' cy='278.53' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='371.68' cy='203.24' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='359.52' cy='194.38' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='453.82' cy='183.37' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='452.39' cy='203.85' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='355.26' cy='183.35' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='482.53' cy='295.89' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='387.59' cy='224.61' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='420.85' cy='207.06' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='351.16' cy='153.80' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='404.30' cy='327.49' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='342.61' cy='238.07' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='422.03' cy='196.23' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='458.46' cy='224.30' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='361.32' cy='225.66' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='460.52' cy='272.80' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='484.33' cy='245.91' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='465.80' cy='257.33' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='477.21' cy='282.82' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='451.99' cy='251.58' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='414.05' cy='185.47' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='414.77' cy='350.85' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='432.17' cy='239.46' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='354.69' cy='273.98' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='256.72' cy='135.50' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='468.68' cy='322.46' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='381.07' cy='210.30' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='350.86' cy='428.88' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='434.50' cy='160.28' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='486.17' cy='283.67' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='418.83' cy='308.66' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='255.90' cy='186.56' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='426.78' cy='235.25' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='242.29' cy='146.00' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='447.97' cy='237.09' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='502.96' cy='176.85' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='387.99' cy='210.21' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='428.74' cy='242.58' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='430.98' cy='234.12' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='437.81' cy='341.74' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='351.62' cy='229.43' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='329.43' cy='210.19' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='365.86' cy='240.43' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='392.37' cy='176.32' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='360.24' cy='235.56' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='423.61' cy='171.26' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='454.06' cy='272.60' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='411.83' cy='236.34' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='432.17' cy='230.30' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='299.33' cy='346.72' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='334.41' cy='235.27' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='512.84' cy='187.47' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='420.24' cy='259.85' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='457.64' cy='260.67' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='443.23' cy='225.12' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='554.35' cy='211.65' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='468.36' cy='189.24' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='457.55' cy='164.05' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='322.65' cy='182.64' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='515.91' cy='229.92' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='397.76' cy='246.27' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='445.42' cy='254.81' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='361.34' cy='311.70' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='404.78' cy='110.76' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='475.23' cy='203.30' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='450.11' cy='270.36' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='374.17' cy='344.64' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='475.01' cy='257.01' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='456.87' cy='235.37' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='304.21' cy='349.91' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='369.43' cy='161.50' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='480.66' cy='276.56' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='443.58' cy='207.70' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='430.82' cy='250.73' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='330.93' cy='299.16' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='409.69' cy='317.48' r='4.05' style='stroke-width: 0.75; stroke: #A6D854; fill: #A6D854;' />
+<circle cx='239.98' cy='298.01' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='400.88' cy='163.22' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='450.95' cy='229.27' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='407.86' cy='351.24' r='4.05' style='stroke-width: 0.75; stroke: #66C2A5; fill: #66C2A5;' />
+<circle cx='294.95' cy='277.35' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='248.41' cy='208.14' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='327.82' cy='171.06' r='4.05' style='stroke-width: 0.75; stroke: #FFD92F; fill: #FFD92F;' />
+<circle cx='407.41' cy='157.89' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='497.82' cy='253.80' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='480.63' cy='165.50' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='258.89' cy='267.54' r='4.05' style='stroke-width: 0.75; stroke: #B3B3B3; fill: #B3B3B3;' />
+<circle cx='402.24' cy='150.79' r='4.05' style='stroke-width: 0.75; stroke: #E78AC3; fill: #E78AC3;' />
+<circle cx='476.34' cy='224.65' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<circle cx='261.04' cy='176.96' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='223.89' cy='118.06' r='4.05' style='stroke-width: 0.75; stroke: #E5C494; fill: #E5C494;' />
+<circle cx='380.49' cy='247.69' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='396.87' cy='204.09' r='4.05' style='stroke-width: 0.75; stroke: #8DA0CB; fill: #8DA0CB;' />
+<circle cx='491.48' cy='224.76' r='4.05' style='stroke-width: 0.75; stroke: #FC8D62; fill: #FC8D62;' />
+<text x='425.35' y='143.62' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Crested Millipedes</text>
+<text x='399.72' y='267.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Acalyptrate Flies</text>
+<text x='426.78' y='218.87' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mites and Ticks</text>
+<text x='242.88' y='242.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Grass Tubeworm Moths</text>
+<text x='440.51' y='438.38' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Two-spotted Lady Beetle</text>
+<text x='358.26' y='282.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Aedes</text>
+<text x='168.88' y='227.60' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow Fever Mosquito</text>
+<text x='387.15' y='133.46' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Asian Tiger Mosquito</text>
+<text x='369.78' y='331.05' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Funnel Weavers</text>
+<text x='351.98' y='361.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Typical Funnel Weavers</text>
+<text x='450.38' y='231.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Grass Spiders</text>
+<text x='455.42' y='200.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Stored grain moth</text>
+<text x='554.67' y='233.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Lace web spiders</text>
+<text x='488.15' y='254.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Laceweaver</text>
+<text x='269.39' y='94.54' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Twin-flagged Jumping Spider</text>
+<text x='285.00' y='128.22' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Green Anole</text>
+<text x='467.10' y='216.00' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eurasian Red-and-black Melyrid</text>
+<text x='382.33' y='221.54' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Carpet Beetles</text>
+<text x='396.52' y='143.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Asian Carpet Beetle</text>
+<text x='391.11' y='216.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Varied Carpet Beetle</text>
+<text x='385.87' y='254.55' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Anyphaena</text>
+<text x='398.60' y='230.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ghost Spiders</text>
+<text x='436.77' y='230.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Aphids</text>
+<text x='505.91' y='303.67' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bee Moth</text>
+<text x='325.87' y='245.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Western Honey Bee</text>
+<text x='476.75' y='262.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Narrow-waisted Wasps, Ants, and Bees</text>
+<text x='357.74' y='275.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Spiders</text>
+<text x='379.72' y='285.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Orbweavers</text>
+<text x='414.68' y='244.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Orbweavers</text>
+<text x='397.50' y='290.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Orbweavers and Allies</text>
+<text x='359.02' y='276.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Spiders</text>
+<text x='442.35' y='373.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cross Orbweaver</text>
+<text x='421.69' y='157.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Nosy Pill Woodlouse</text>
+<text x='396.02' y='247.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Pill Woodlouse</text>
+<text x='199.82' y='282.38' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Giant Daddy-long-legs Spider</text>
+<text x='289.70' y='172.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Arthropods</text>
+<text x='98.13' y='248.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Witch</text>
+<text x='449.07' y='240.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Carpet Beetles</text>
+<text x='268.26' y='184.66' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Banded Black Carpet Beetle</text>
+<text x='465.62' y='333.68' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Carpet Beetle</text>
+<text x='442.07' y='245.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Attagenus unicolor species group</text>
+<text x='495.68' y='222.92' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Asiatic Wall Jumping Spider</text>
+<text x='410.92' y='104.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Red-legged Spider Wasp</text>
+<text x='253.37' y='411.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Grey House Spider</text>
+<text x='302.64' y='282.00' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Small Mayflies</text>
+<text x='451.90' y='207.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Flat wasps</text>
+<text x='350.08' y='233.92' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Giant and Wood Cockroaches</text>
+<text x='411.01' y='207.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Oriental Cockroach</text>
+<text x='284.64' y='124.67' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Blattella</text>
+<text x='355.68' y='182.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>German Cockroach</text>
+<text x='349.87' y='193.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cockroaches and Termites</text>
+<text x='499.43' y='248.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Boxelder Bug</text>
+<text x='305.29' y='264.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brachyceran Flies</text>
+<text x='385.46' y='211.20' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Braconid Wasps</text>
+<text x='416.30' y='298.81' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bluebottle Flies</text>
+<text x='429.05' y='257.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Blue Blowfly</text>
+<text x='434.25' y='198.49' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Blow Flies</text>
+<text x='377.55' y='224.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Calyptrate Flies</text>
+<text x='282.90' y='260.71' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Carpenter Ants</text>
+<text x='500.53' y='222.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Black Carpenter Ant</text>
+<text x='413.45' y='340.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Campopleginae</text>
+<text x='340.08' y='225.91' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ground Beetles</text>
+<text x='384.34' y='215.64' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ant-mimic Sac Spiders</text>
+<text x='445.87' y='201.38' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-palped Ant-mimic Sac Spider</text>
+<text x='361.95' y='266.46' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Gall and Forest Midges</text>
+<text x='259.46' y='90.84' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Striped Bark Scorpion</text>
+<text x='298.64' y='130.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Biting Midges</text>
+<text x='426.20' y='201.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Camel Crickets</text>
+<text x='440.83' y='260.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chalcidoid Wasps</text>
+<text x='442.09' y='195.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Blue Mud-dauber Wasp</text>
+<text x='456.66' y='277.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Longlegged Sac Spiders</text>
+<text x='426.76' y='296.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Northern Yellow Sac Spider</text>
+<text x='488.42' y='302.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Pseudoscorpion</text>
+<text x='407.05' y='237.79' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Non-biting Midges</text>
+<text x='438.33' y='266.90' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chironominae</text>
+<text x='398.41' y='193.99' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chironomini</text>
+<text x='338.63' y='210.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chironomus</text>
+<text x='386.14' y='236.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Chironomus Group</text>
+<text x='377.32' y='132.90' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Metallic Bluish-green Cuckoo Wasp</text>
+<text x='293.22' y='319.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Leaf Beetles</text>
+<text x='331.27' y='254.48' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>common green lacewings</text>
+<text x='383.05' y='356.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>carnea-group Green Lacewings</text>
+<text x='361.21' y='244.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Green Lacewings</text>
+<text x='342.19' y='259.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Chrysopini</text>
+<text x='340.66' y='303.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Leafhoppers</text>
+<text x='372.93' y='224.49' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Bed Bug</text>
+<text x='349.30' y='206.92' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Clogmia</text>
+<text x='342.15' y='207.87' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bathroom Moth Fly</text>
+<text x='370.16' y='230.25' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Leafcurling Sac Spiders</text>
+<text x='413.14' y='241.09' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Seven-spotted Lady Beetle</text>
+<text x='402.85' y='266.22' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Beetles</text>
+<text x='332.32' y='197.22' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Feral Pigeon</text>
+<text x='480.01' y='192.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Coras</text>
+<text x='338.29' y='336.71' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Coriarachnini</text>
+<text x='109.35' y='313.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Garden Snail</text>
+<text x='221.63' y='232.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Crambid Snout Moths</text>
+<text x='382.93' y='213.20' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Acrobat Ants</text>
+<text x='235.67' y='89.98' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tailed Cellar Spider</text>
+<text x='365.61' y='222.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cat Flea</text>
+<text x='350.25' y='232.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ctenolepisma</text>
+<text x='424.32' y='214.17' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Four-lined Silverfish</text>
+<text x='246.68' y='202.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-tailed Silverfish</text>
+<text x='333.27' y='259.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Culex</text>
+<text x='466.38' y='211.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common house mosquito</text>
+<text x='295.03' y='303.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mosquitoes</text>
+<text x='364.46' y='302.80' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Culicine Mosquitoes</text>
+<text x='300.27' y='214.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mosquitoes and Midges</text>
+<text x='229.01' y='312.64' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Masked Chafers</text>
+<text x='394.19' y='226.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cyclorrhaphan Flies</text>
+<text x='143.54' y='176.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Delphacid Planthoppers</text>
+<text x='482.74' y='197.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>American Dog Tick</text>
+<text x='494.96' y='245.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Larder Beetle</text>
+<text x='412.74' y='246.24' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Skin Beetles</text>
+<text x='351.43' y='203.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Spotted Cucumber Beetle</text>
+<text x='357.30' y='220.90' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Flies</text>
+<text x='174.81' y='293.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Somber Carpet Moth</text>
+<text x='463.69' y='234.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-legged Flies</text>
+<text x='459.37' y='173.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Dark Fishing Spider</text>
+<text x='301.15' y='248.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Stone Spiders</text>
+<text x='401.61' y='222.54' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Small Fruit Flies</text>
+<text x='300.90' y='201.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Fruit Fly</text>
+<text x='374.82' y='239.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Drosophila repleta</text>
+<text x='347.32' y='245.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Vinegar and Fruit Flies</text>
+<text x='294.18' y='329.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>European Pepper Moth</text>
+<text x='442.17' y='295.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Woodlouse Spider</text>
+<text x='355.49' y='241.87' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Click Beetles</text>
+<text x='449.66' y='277.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Morning-glory Plume Moth</text>
+<text x='339.13' y='446.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>White-shouldered House Moth</text>
+<text x='399.45' y='272.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Entelegyne Spiders</text>
+<text x='397.15' y='236.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Slender Springtails</text>
+<text x='429.18' y='225.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Elongate Springtails</text>
+<text x='482.10' y='346.36' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mayflies</text>
+<text x='252.72' y='456.90' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Light Brown Apple Moth</text>
+<text x='382.08' y='428.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eratigena</text>
+<text x='357.01' y='395.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Giant House Spider Complex</text>
+<text x='406.01' y='446.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Giant House Spider</text>
+<text x='214.36' y='173.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Underwing, Tiger, Tussock, and Allied Moths</text>
+<text x='277.75' y='201.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ring-legged Earwig</text>
+<text x='314.53' y='342.77' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pug Moths</text>
+<text x='245.26' y='78.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Blue-eyed Ensign Wasp</text>
+<text x='463.24' y='174.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Oriental Beetle</text>
+<text x='444.34' y='265.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>European Earwig</text>
+<text x='335.53' y='249.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ants</text>
+<text x='301.67' y='205.48' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Formicine Ants</text>
+<text x='399.71' y='235.80' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Fungi Including Lichens</text>
+<text x='402.54' y='142.37' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>fuscatus-group Paper Wasps</text>
+<text x='455.96' y='147.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Galerita bicolor</text>
+<text x='21.33' y='139.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tokay Gecko</text>
+<text x='386.45' y='293.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Twirler Moths</text>
+<text x='319.70' y='326.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Curved-horn Moths</text>
+<text x='378.42' y='263.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Geometer Moths</text>
+<text x='426.65' y='88.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Smooth Spider Beetle</text>
+<text x='352.79' y='269.91' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Stealthy Ground Spiders</text>
+<text x='247.21' y='138.17' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>True Crickets</text>
+<text x='314.98' y='188.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Field Crickets</text>
+<text x='166.25' y='273.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tropical House Cricket</text>
+<text x='315.55' y='221.53' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>True Crickets and Allies</text>
+<text x='347.84' y='226.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Gryllus</text>
+<text x='451.72' y='234.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Marmorated Stink Bug</text>
+<text x='439.98' y='215.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Asian Lady Beetle</text>
+<text x='267.77' y='268.20' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Adanson's House Jumper</text>
+<text x='265.12' y='166.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Geckos</text>
+<text x='106.43' y='224.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Asian House Gecko</text>
+<text x='70.60' y='141.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tropical House Gecko</text>
+<text x='264.31' y='95.77' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mediterranean Gecko</text>
+<text x='331.40' y='270.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>True Bugs, Hoppers, Aphids, and allies</text>
+<text x='324.76' y='119.17' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Bark Centipede</text>
+<text x='331.66' y='195.93' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Soldier Fly</text>
+<text x='451.77' y='193.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Parson Spider</text>
+<text x='262.87' y='415.66' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Western Parson Spider</text>
+<text x='537.96' y='200.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Hesperomyces harmoniae</text>
+<text x='163.09' y='169.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pantropical Huntsman Spider</text>
+<text x='372.61' y='294.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>True Bugs</text>
+<text x='414.10' y='169.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>garden ghost spider</text>
+<text x='401.73' y='178.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Barn Swallow</text>
+<text x='367.91' y='451.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown House Moth</text>
+<text x='258.71' y='383.93' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Marbled Cellar Spider</text>
+<text x='400.17' y='261.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ants, Bees, Wasps, and Sawflies</text>
+<text x='405.31' y='144.49' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Green Cloverworm Moth</text>
+<text x='413.50' y='306.91' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ichneumonid Wasps</text>
+<text x='408.84' y='314.77' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Ichneumonid and Braconid Wasps</text>
+<text x='436.37' y='446.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Idaea</text>
+<text x='307.85' y='210.95' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Insects</text>
+<text x='131.80' y='355.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Red-shouldered Bug</text>
+<text x='339.63' y='166.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Round-backed Millipedes</text>
+<text x='165.82' y='253.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Drywood Termites</text>
+<text x='291.50' y='181.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Southern House Spider</text>
+<text x='145.90' y='318.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Carpet Moths</text>
+<text x='238.50' y='216.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tobacco Beetle</text>
+<text x='446.87' y='251.48' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Citronella Ants, Fuzzy Ants, and Allies</text>
+<text x='212.18' y='260.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Widow</text>
+<text x='291.82' y='390.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Western Black Widow</text>
+<text x='124.84' y='311.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mourning Gecko</text>
+<text x='350.77' y='260.64' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Butterflies and Moths</text>
+<text x='470.98' y='283.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Silverfish</text>
+<text x='316.98' y='247.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Silverfishes</text>
+<text x='481.51' y='281.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Western Conifer Seed Bug</text>
+<text x='443.01' y='247.92' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>flowerpot parasol</text>
+<text x='373.68' y='294.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Limoniid Crane Flies</text>
+<text x='244.08' y='330.38' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Argentine Ant</text>
+<text x='439.88' y='275.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Sheetweb and Dwarf Weavers</text>
+<text x='361.64' y='223.60' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Domestic Booklice</text>
+<text x='441.19' y='269.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Stone Centipedes</text>
+<text x='447.98' y='246.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Stone Centipedes</text>
+<text x='178.70' y='232.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Recluse Spiders</text>
+<text x='425.59' y='100.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown Recluse</text>
+<text x='406.36' y='263.95' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Greenbottle Flies</text>
+<text x='284.68' y='179.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Australian Sheep Blow Fly</text>
+<text x='466.97' y='255.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common European Greenbottle Fly</text>
+<text x='360.69' y='240.44' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wolf Spiders</text>
+<text x='422.42' y='148.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Lycosinae</text>
+<text x='246.11' y='230.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wolf Spiders and Allies</text>
+<text x='482.72' y='165.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Dimorphic Jumping Spider</text>
+<text x='429.23' y='501.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Southern Oak Bush-cricket</text>
+<text x='325.04' y='216.66' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Megaselia</text>
+<text x='337.75' y='147.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Scaled Hump-backed Fly</text>
+<text x='466.16' y='169.55' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Melanotus</text>
+<text x='397.12' y='235.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>June Beetles</text>
+<text x='159.81' y='175.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Gray Wall Jumping Spider</text>
+<text x='325.83' y='422.20' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Half-edged Wall Jumping Spider</text>
+<text x='340.06' y='242.78' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ribbon Jumping Spider</text>
+<text x='258.15' y='240.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>South American Toothed Hacklemesh Weaver</text>
+<text x='132.33' y='346.72' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mexigonus</text>
+<text x='132.87' y='37.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Micropholcus fauroti</text>
+<text x='397.07' y='222.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Plant Bugs</text>
+<text x='377.55' y='222.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Muroids</text>
+<text x='405.58' y='259.05' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Mouse</text>
+<text x='398.25' y='281.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Musca</text>
+<text x='390.24' y='204.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common House Fly</text>
+<text x='422.98' y='252.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Flies and Allies</text>
+<text x='441.12' y='272.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Muscoid Flies</text>
+<text x='371.95' y='303.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Fungus Gnats</text>
+<text x='420.24' y='167.70' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-necked Seed Bug</text>
+<text x='286.20' y='387.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Myrmicine Ants</text>
+<text x='479.63' y='192.70' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>flea jumping spider</text>
+<text x='428.20' y='271.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Nematoceran Flies</text>
+<text x='275.69' y='282.17' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Spotted Orbweavers</text>
+<text x='352.31' y='242.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tiger Crane Flies</text>
+<text x='104.62' y='63.81' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Red House Spider</text>
+<text x='377.11' y='286.23' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Netelia</text>
+<text x='332.02' y='196.86' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Southern Green Stink Bug</text>
+<text x='448.76' y='321.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Large Yellow Underwing</text>
+<text x='312.62' y='314.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Cutworm Moths and Allies</text>
+<text x='388.31' y='314.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cutworms and Dart Moths</text>
+<text x='393.55' y='223.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Owlet Moths and Allies</text>
+<text x='332.02' y='276.38' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>False chinch bugs</text>
+<text x='272.81' y='234.73' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wall Spiders</text>
+<text x='226.09' y='250.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wall Spider</text>
+<text x='436.24' y='259.66' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Oegoconia</text>
+<text x='434.23' y='294.91' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bot Flies, Blow Flies, and Allies</text>
+<text x='262.10' y='413.06' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow V Moth</text>
+<text x='414.13' y='248.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ophion</text>
+<text x='353.65' y='203.40' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Sawtoothed Grain Beetle</text>
+<text x='484.75' y='296.67' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Strawberry Root Weevil</text>
+<text x='487.65' y='300.48' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Vine Weevil</text>
+<text x='369.91' y='191.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Greenhouse Millipede</text>
+<text x='368.89' y='89.84' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Grass lynx spiders</text>
+<text x='462.81' y='201.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Colourful Comb-footed Spiders</text>
+<text x='412.38' y='169.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Common House Spider</text>
+<text x='126.99' y='138.82' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Longhorn Crazy Ant</text>
+<text x='438.35' y='163.73' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>North American Wood Cockroaches</text>
+<text x='417.87' y='354.67' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Thin-legged Wolf Spiders</text>
+<text x='412.93' y='189.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>House Sparrow</text>
+<text x='395.17' y='257.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Penicillium</text>
+<text x='214.97' y='240.80' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Variegated Cutworm Moth</text>
+<text x='286.02' y='195.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Periplaneta</text>
+<text x='293.05' y='168.88' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>American Cockroach</text>
+<text x='167.93' y='192.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Australian Cockroach</text>
+<text x='313.14' y='151.25' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Smoky Brown Cockroach</text>
+<text x='255.76' y='343.11' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Turkestan Cockroach</text>
+<text x='461.36' y='219.91' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>North American Deer Mice</text>
+<text x='459.08' y='168.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>White-footed Mouse</text>
+<text x='475.30' y='382.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>European Harvestman</text>
+<text x='228.13' y='157.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Big-headed Ants</text>
+<text x='424.01' y='156.94' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>African Big-headed Ant</text>
+<text x='188.59' y='305.36' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Phereoeca</text>
+<text x='148.04' y='108.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Household Casebearer</text>
+<text x='426.25' y='253.81' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Phidippus</text>
+<text x='429.55' y='259.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bold Jumping Spider</text>
+<text x='267.19' y='405.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Johnson's Jumping Spider</text>
+<text x='387.05' y='315.67' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Running Crab Spiders</text>
+<text x='468.91' y='262.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Running Crab Spiders</text>
+<text x='430.58' y='454.03' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eurasian Running Crab Spider</text>
+<text x='509.26' y='247.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>White-striped Running Crab Spider</text>
+<text x='302.28' y='248.09' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cellar Spiders</text>
+<text x='444.72' y='211.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pholcinae</text>
+<text x='455.85' y='215.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Cellar Spiders</text>
+<text x='496.94' y='211.60' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cellar Spider</text>
+<text x='389.88' y='274.56' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Long-bodied Cellar Spider</text>
+<text x='369.39' y='208.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Humpbacked Flies</text>
+<text x='361.67' y='331.57' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Knot-horn Moths</text>
+<text x='309.73' y='295.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Phycitini</text>
+<text x='307.22' y='246.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>May Beetles</text>
+<text x='135.84' y='306.55' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Short-bodied Cellar Spider</text>
+<text x='443.62' y='232.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cabbage White</text>
+<text x='483.45' y='155.68' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>American Nursery Web Spider</text>
+<text x='408.08' y='439.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>California Flattened Jumping Spider</text>
+<text x='451.87' y='158.70' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tan Jumping Spider</text>
+<text x='213.01' y='82.80' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pantropical Jumping Spider</text>
+<text x='378.03' y='229.30' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Indian-Meal Moth</text>
+<text x='387.66' y='247.18' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Diamondback Moth</text>
+<text x='446.52' y='194.24' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Paper Wasps</text>
+<text x='468.26' y='284.42' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>European Paper Wasp</text>
+<text x='491.64' y='230.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Northern Paper Wasp</text>
+<text x='416.94' y='110.29' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Metric Paper Wasp</text>
+<text x='498.01' y='269.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Cluster Flies</text>
+<text x='454.70' y='216.35' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Spider Wasps</text>
+<text x='453.15' y='295.41' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Rough Woodlouse</text>
+<text x='526.39' y='282.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brickwork Woodlouse</text>
+<text x='387.51' y='211.82' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Porcellionides</text>
+<text x='407.30' y='166.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Powder Blue Isopod</text>
+<text x='475.77' y='173.99' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black-palped Jumping Spider</text>
+<text x='413.14' y='449.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>House Jumping Spider</text>
+<text x='421.04' y='277.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mealybugs</text>
+<text x='467.74' y='208.97' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pseudoophonus</text>
+<text x='406.36' y='263.19' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Barklice, Booklice, and Parasitic Lice</text>
+<text x='348.80' y='273.95' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Psychoda</text>
+<text x='335.27' y='96.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trickling Filter Fly</text>
+<text x='434.57' y='252.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Moth Flies and Sand Flies</text>
+<text x='375.08' y='235.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Moth Flies</text>
+<text x='340.21' y='325.09' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Plume Moths</text>
+<text x='345.26' y='270.76' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Winged and Once-winged Insects</text>
+<text x='172.24' y='59.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Surinam Cockroach</text>
+<text x='337.77' y='308.00' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pyralid Snout Moths</text>
+<text x='454.29' y='219.85' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Meal moth</text>
+<text x='94.30' y='85.88' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tropical Meal Moth</text>
+<text x='430.25' y='344.82' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pyralid and Crambid Snout Moths</text>
+<text x='346.25' y='90.03' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Rabid Wolf Spider</text>
+<text x='233.25' y='177.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Black Rat</text>
+<text x='496.55' y='294.39' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Masked Hunter</text>
+<text x='437.42' y='467.46' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>bright-spotted groundbug</text>
+<text x='401.36' y='261.55' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>RTA Clade Spiders</text>
+<text x='306.10' y='269.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Jumping Spiders</text>
+<text x='363.85' y='239.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Jumping Spiders</text>
+<text x='475.84' y='293.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Zebra Jumping Spider</text>
+<text x='324.90' y='192.84' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Flesh Flies</text>
+<text x='370.23' y='165.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Flesh Flies and Satellite Flies</text>
+<text x='292.40' y='213.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Scarabs</text>
+<text x='348.09' y='183.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow-legged Mud-dauber Wasp</text>
+<text x='453.52' y='213.03' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brush-legged Spiders</text>
+<text x='471.51' y='257.42' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Schizophoran Flies</text>
+<text x='388.35' y='259.85' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Dark-winged Fungus Gnats</text>
+<text x='384.04' y='250.82' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Fungus Gnats and Gall Midges</text>
+<text x='355.02' y='203.28' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Scopula</text>
+<text x='321.92' y='369.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Scotophaeus</text>
+<text x='316.09' y='423.73' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mouse Spider</text>
+<text x='453.32' y='214.81' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Centipede</text>
+<text x='153.25' y='270.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Scytodes</text>
+<text x='469.23' y='219.51' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Common Spitting Spider</text>
+<text x='72.80' y='209.31' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Crescent-eyed Spiders</text>
+<text x='378.19' y='327.50' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Sergiolus</text>
+<text x='316.74' y='136.49' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Grain Weevils</text>
+<text x='305.44' y='47.65' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Rice Weevil</text>
+<text x='293.53' y='237.77' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Smeringopus</text>
+<text x='125.80' y='133.32' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pale Cellar Spider</text>
+<text x='150.87' y='284.36' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Huntsman Spiders</text>
+<text x='347.06' y='114.15' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>shortbodied cellar spider</text>
+<text x='51.53' y='178.58' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Pearl Moths</text>
+<text x='417.74' y='198.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Armyworm Moths</text>
+<text x='288.36' y='188.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Fall Armyworm Moth</text>
+<text x='390.49' y='324.70' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Rove Beetles</text>
+<text x='389.21' y='266.87' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>False Widow Spiders</text>
+<text x='421.08' y='544.10' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common False Widow</text>
+<text x='486.40' y='221.91' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Boreal Combfoot</text>
+<text x='292.03' y='350.00' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>False Black Widow</text>
+<text x='252.38' y='392.33' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Noble False Widow</text>
+<text x='431.15' y='194.08' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Triangulate Combfoot</text>
+<text x='438.37' y='211.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Drugstore Beetle</text>
+<text x='251.71' y='157.20' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Waves and Mochas</text>
+<text x='330.23' y='220.47' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Brown-banded Cockroach</text>
+<text x='446.32' y='365.13' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Sylvicola</text>
+<text x='339.87' y='161.21' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>True Horse Flies</text>
+<text x='345.89' y='207.95' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tachinid Flies</text>
+<text x='425.24' y='164.48' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Greenhouse Camel Cricket</text>
+<text x='71.61' y='331.99' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tanaemyrmex</text>
+<text x='164.29' y='149.95' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ghost Ant</text>
+<text x='445.47' y='222.71' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Odorous House Ant</text>
+<text x='347.82' y='188.89' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Moorish Gecko</text>
+<text x='326.53' y='348.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>House Funnel-web Spiders</text>
+<text x='477.40' y='306.59' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Barn Funnel Weaver</text>
+<text x='495.98' y='285.85' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Yellow Mealworm Beetle</text>
+<text x='346.15' y='260.14' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Darkling Beetles</text>
+<text x='414.24' y='285.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tetragnatha</text>
+<text x='486.77' y='266.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Immigrant Pavement Ant</text>
+<text x='415.29' y='143.07' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Japanese House Centipede</text>
+<text x='391.94' y='250.26' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Comb-footed Spiders</text>
+<text x='302.13' y='351.83' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Theridion</text>
+<text x='333.87' y='313.74' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Firebrat</text>
+<text x='449.78' y='304.96' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Crab Spiders</text>
+<text x='443.71' y='145.43' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tigrosa</text>
+<text x='281.55' y='95.52' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tigrosa annexa</text>
+<text x='488.38' y='168.63' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Wetland Giant Wolf Spider</text>
+<text x='342.72' y='250.42' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Case-bearing Clothes Moth</text>
+<text x='324.47' y='261.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Fungus Moths, Clothes Moths, &amp; Allies</text>
+<text x='333.93' y='258.88' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: #000000; fill-opacity: 0.80; font-family: "Arial";'>Tineinae</text>
+<text x='312.29' y='215.25' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Bagworms, Clothes Moths, and Allies</text>
+<text x='426.27' y='256.02' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Webbing Clothes Moth</text>
+<text x='337.58' y='283.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Common Crane Flies</text>
+<text x='303.92' y='292.04' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Large Crane Flies</text>
+<text x='341.60' y='311.71' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Tipulinae</text>
+<text x='395.77' y='269.61' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Typical Crane Flies</text>
+<text x='230.61' y='221.34' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Crane Flies</text>
+<text x='485.80' y='184.75' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Broad-faced Sac Spider</text>
+<text x='461.06' y='265.80' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trichocera</text>
+<text x='423.95' y='248.45' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Caddisflies</text>
+<text x='323.67' y='271.69' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Triplicitipula</text>
+<text x='484.89' y='271.59' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trochosa</text>
+<text x='405.91' y='228.44' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Trogoderma</text>
+<text x='443.33' y='150.01' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Japanese Burrowing Cricket</text>
+<text x='400.76' y='122.79' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>European Hornet</text>
+<text x='530.53' y='247.73' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>German Yellowjacket</text>
+<text x='468.63' y='188.12' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Eastern Yellowjacket</text>
+<text x='408.66' y='248.99' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Ground Crab Spiders</text>
+<text x='260.61' y='296.09' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Leafhopper Assassin Bug</text>
+<text x='282.13' y='419.16' text-anchor='middle' style='font-size: 8.40px; font-weight: bold; font-style: italic;fill: none; font-family: "Arial";'>Mediterranean Spiny False Wolf Spider</text>
+</g>
 </g>
 </svg>
