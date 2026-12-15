@@ -45,9 +45,13 @@ knitr::opts_chunk$set(comment="", cache=T, warning = F, message = F, fig.path = 
                       fig.height=6, fig.width=6, out.width="900px")
 ```
 
+# The biogeography of life indoors
+
+While it may seem that our [little boxes made of ticky tacky](https://people.wku.edu/charles.smith/MALVINA/mr094.htm) all end up the same, life, uh, finds a way ([Goldblum, 1993](https://www.youtube.com/watch?v=oijEsqT2QKQ)). The outdoor environment sets the stage for distinct pools of species available to worm their way indoors, and dispersal among these climate-controlled islands is somewhat restricted. The result is that our newly invented, roughly standardized, constructed cave habitats act as a globally-distributed ecological observatory. These maps aim to expose the diversity and similarity of our cohoused critters.
+
 # Gather observations of nature
 
-Download iNaturalist observations from [Never Home Alone](https://www.inaturalist.org/projects/never-home-alone-the-wild-life-of-homes). Drop rare species with less than 20 observations (sorry). Then map the observations, colored by phylum.
+Download iNaturalist observations from [Never Home Alone](https://www.inaturalist.org/projects/never-home-alone-the-wild-life-of-homes).Then map the observations, colored by phylum.
 
 ```{r load_data, results='hide'}
 ortho <- "+proj=ortho +lat_0=12 +lon_0=-80" #orthographic projection from this vantage point
@@ -57,7 +61,7 @@ box <- rnaturalearth::ne_countries(scale = "small", returnclass = "sf") %>% filt
 
 phyla.ungrouped <- c(amphibian="Amphibia", `other animal`="Animalia", spider="Arachnida", bird="Aves", chromista="Chromista", fungus="Fungi", insect="Insecta", mammal="Mammalia", plant="Plantae", mollusc="Mollusca", protozoa="Protozoa", reptile="Reptilia")
 
-rare_cutoff <- 10 #drop rare species
+rare_cutoff <- 0 #drop rare species
 
 #GBIF data with iNaturalist observations
 dat.points <- read_csv("data/observations-524273.csv.gz", guess_max=1e6) %>% 
@@ -188,7 +192,7 @@ n_clusters <- 8
 pal <- c(brewer.pal(8, "Set2"), brewer.pal(12, "Set3"))[1:n_clusters] %>% set_names(1:n_clusters)
 pal.names <- c("teal", "orange", "blue", "pink", "green", "yellow", "tan", "grey") %>% set_names(1:8)
 
-set.seed(1)
+set.seed(2)
 tri.km <-  dat.tri %>% decostand("hellinger") %>% kmeans(n_clusters)
 tri.full$cluster <- factor(tri.km$cluster)
 ```
@@ -293,10 +297,10 @@ inat_photo <- function(scientific_name) {
     return(NA) 
   }
 }
-# topphotos <- topspecies %>%  count(species, phylum, n_total, emoji, name = "cells") %>%
-#   mutate(photo = map_chr(species, inat_photo))
-# #note that sometimes inat and gbif taxonomy don't agree and this will need manual updating
-# write_csv(topphotos, "data/nhana_inat_photos.csv")
+topphotos <- topspecies %>%  count(species, phylum, n_total, emoji, name = "cells") %>%
+  mutate(photo = map_chr(species, inat_photo))
+#note that sometimes inat and gbif taxonomy don't agree and this will need manual updating
+write_csv(topphotos, "data/nhana_inat_photos.csv")
 
 topphotos <- left_join(topspecies, read_csv("data/nhana_inat_photos.csv")) %>% 
   mutate(area = st_area(tri.full), side = sqrt(area),
@@ -312,7 +316,7 @@ photoplot <- ggplot() +
   scale_pattern_filename_manual(values=set_names(topphotos$photo, topphotos$grid_id), guide="none") +
   theme_void() + scale_color_manual(values=pal, guide="none")
 
-#ggsave(photoplot, filename="images-nhana/photomap.png", height=8, width=8, dpi=500)
+ggsave(photoplot, filename="images-nhana/photomap.png", height=8, width=8, dpi=500)
 ```
 
 ![photomap](images-nhana/photomap.png)
@@ -361,7 +365,7 @@ pheatmap(t(dat.tri.top), clustering_method="mcquitty", color = mako(100),
 
 # Arrange clusters along gradient
 
-Order the clusters by similarity in a linear gradient. This could capture an urban to forest gradient, or riparian to alpine, or differences in human interest for different areas. To do this, order clusters  along the number line by running a 1 dimensional NMDS ordination on the centers of each cluster. Then map the ordered cluster number to a color scale.
+Order the clusters by similarity in a linear gradient. This could capture a latitudinal gradient, a progression of dispersal, or differences in human interest for different areas. To do this, order clusters  along the number line by running a 1 dimensional NMDS ordination on the centers of each cluster. Then map the ordered cluster number to a color scale.
 
 ```{r gradient}
 tri.km.nmds <- metaMDS(decostand(tri.km$centers, "hellinger"), k=1, trace=F, autotransform=F)
